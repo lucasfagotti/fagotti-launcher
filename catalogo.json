@@ -46,13 +46,20 @@
     {
       "id": "revenda",
       "nome": "Car Flipping",
-      "versao": "0.0.0",
+      "versao": "0.1.0",
       "pagina": "",
       "descricao": {
         "pt": "Compre oficinas, reforme carros e venda por mais.",
         "en": "Buy garages, restore cars and sell them for more.",
         "es": "Compra talleres, restaura coches y véndelos por más."
-      }
+      },
+      "novidades": {
+        "pt": "Primeira versão pública.",
+        "en": "First public release.",
+        "es": "Primera versión pública."
+      },
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/revenda-0.1.0/Revenda-0.1.0.zip",
+      "sha256": "600ffdacd10907caae5c681b56a912206d9c9561818a62c99854a170952ef362"
     }
   ]
 }
