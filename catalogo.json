@@ -14,7 +14,12 @@
       "url": "",
       "sha256": "",
       "pagina": "",
-      "novidades": {}
+      "novidades": {},
+      "descricao": {
+        "pt": "Monte sua transportadora: crie a companhia, alugue ou compre sedes, contrate motoristas e entregue cargas por todo o mapa.",
+        "en": "Build your trucking company: create the brand, rent or buy offices, hire drivers and deliver cargo across the whole map.",
+        "es": "Monta tu empresa de transporte: crea la compañía, alquila o compra sedes, contrata conductores y entrega cargas por todo el mapa."
+      }
     }
   ]
 }

@@ -1,5 +1,7 @@
 # Fagotti Launcher
 
+![Fagotti Launcher](screenshot.jpg)
+
 Launcher for Fagotti's GTA VI mods (Palas Edition on PC). It finds the mods you have installed, tells you when there is a new version, shows the errors from your last game session and starts the game with mods.
 
 [Download the latest version](https://github.com/lucasfagotti/fagotti-launcher/releases/latest/download/FagottiLauncher.exe)
@@ -29,3 +31,5 @@ Launcher de los mods de Fagotti para GTA VI (Palas Edition en PC). Encuentra los
 Si algo falla, abre la pestaña Problemas, haz clic en Copiar informe y pégalo en tu mensaje. El informe lleva las versiones de los mods y el final del registro. No incluye tu nombre de usuario de Windows y no se envía nada automáticamente.
 
 Windows puede mostrar un aviso la primera vez, porque el programa no tiene firma de pago.
+
+Title font: [Anton](https://fonts.google.com/specimen/Anton), SIL Open Font License (ANTON-OFL.txt).
