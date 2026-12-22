@@ -46,7 +46,7 @@
     {
       "id": "revenda",
       "nome": "Car Flipping",
-      "versao": "0.1.0",
+      "versao": "0.3.0",
       "pagina": "",
       "descricao": {
         "pt": "Compre oficinas, reforme carros e venda por mais.",
@@ -54,12 +54,12 @@
         "es": "Compra talleres, restaura coches y véndelos por más."
       },
       "novidades": {
-        "pt": "Primeira versão pública.",
-        "en": "First public release.",
-        "es": "Primera versión pública."
+        "pt": "Carreira de 5 níveis, encomendas de clientes que pagam mais, coleção de 14 clássicos com prêmios e caixa da oficina. App do celular em tema escuro, com fotos.",
+        "en": "A 5-level career, customer orders that pay more, a collection of 14 classics with rewards, and a garage cash box. The phone app now has a dark theme with photos.",
+        "es": "Carrera de 5 niveles, encargos de clientes que pagan más, colección de 14 clásicos con premios y caja del taller. La app del teléfono ahora tiene tema oscuro y fotos."
       },
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/revenda-0.1.0/Revenda-0.1.0.zip",
-      "sha256": "0db8102a2a18ddad05b4a43749c9d4fa66eef2ae966d639acde82cb1296e555e"
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/revenda-0.3.0/Revenda-0.3.0.zip",
+      "sha256": "235a890845932a3b32ecc76eed1fc5cadc58aa8d50ed11a1d3d9c6ef73047b1d"
     }
   ],
   "suporte": {
