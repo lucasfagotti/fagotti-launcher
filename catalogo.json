@@ -28,13 +28,20 @@
     {
       "id": "guincho",
       "nome": "Tow Truck",
-      "versao": "0.0.0",
+      "versao": "0.3.4",
       "pagina": "",
       "descricao": {
         "pt": "Trabalhe de guincho: atenda chamados, resgate carros, suba de nível e conquiste o caminhão-guincho.",
         "en": "Work as a tow driver: answer calls, rescue cars, level up and earn the heavy tow truck.",
         "es": "Trabaja con la grúa: atiende llamadas, rescata coches, sube de nivel y consigue el camión grúa."
-      }
+      },
+      "novidades": {
+        "pt": "Primeira versão pública.",
+        "en": "First public release.",
+        "es": "Primera versión pública."
+      },
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/guincho-0.3.4/Guincho-0.3.4.zip",
+      "sha256": "e938771e40023a0e0d03bd5171389e529f7cff1c351ed5a1a8339026d4800a11"
     },
     {
       "id": "revenda",
