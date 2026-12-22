@@ -1,0 +1,6 @@
+{
+  "launcher": { "id": "launcher", "nome": "Fagotti Launcher", "versao": "1.0.0", "url": "", "sha256": "" },
+  "mods": [
+    { "id": "caminhoneiro", "nome": "Trucker Company", "versao": "0.6.1", "url": "", "sha256": "", "pagina": "", "novidades": {} }
+  ]
+}
