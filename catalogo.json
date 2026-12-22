@@ -11,14 +11,40 @@
       "id": "caminhoneiro",
       "nome": "Trucker Company",
       "versao": "0.6.1",
-      "url": "",
-      "sha256": "",
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.6.1/Caminhoneiro-0.6.1.zip",
+      "sha256": "fe98568cf78c54c156ecbd7a823d9ebe19f84071bccfd49d093d6da9a783e93c",
       "pagina": "",
-      "novidades": {},
+      "novidades": {
+        "pt": "Os carros agora ficam certos em cima da carreta, o celular foi redesenhado com abas e o launcher vem junto.",
+        "en": "Cars now sit properly on the trailer, the phone app was redesigned with tabs, and the launcher is included.",
+        "es": "Los coches ahora quedan bien colocados en el remolque, la app del móvil fue rediseñada con pestañas y el launcher viene incluido."
+      },
       "descricao": {
         "pt": "Monte sua transportadora: crie a companhia, alugue ou compre sedes, contrate motoristas e entregue cargas por todo o mapa.",
         "en": "Build your trucking company: create the brand, rent or buy offices, hire drivers and deliver cargo across the whole map.",
         "es": "Monta tu empresa de transporte: crea la compañía, alquila o compra sedes, contrata conductores y entrega cargas por todo el mapa."
+      }
+    },
+    {
+      "id": "guincho",
+      "nome": "Tow Truck",
+      "versao": "0.0.0",
+      "pagina": "",
+      "descricao": {
+        "pt": "Trabalhe de guincho: atenda chamados, resgate carros, suba de nível e conquiste o caminhão-guincho.",
+        "en": "Work as a tow driver: answer calls, rescue cars, level up and earn the heavy tow truck.",
+        "es": "Trabaja con la grúa: atiende llamadas, rescata coches, sube de nivel y consigue el camión grúa."
+      }
+    },
+    {
+      "id": "revenda",
+      "nome": "Car Flipping",
+      "versao": "0.0.0",
+      "pagina": "",
+      "descricao": {
+        "pt": "Compre oficinas, reforme carros e venda por mais.",
+        "en": "Buy garages, restore cars and sell them for more.",
+        "es": "Compra talleres, restaura coches y véndelos por más."
       }
     }
   ]
