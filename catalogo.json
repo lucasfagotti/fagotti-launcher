@@ -28,7 +28,7 @@
     {
       "id": "guincho",
       "nome": "Tow Truck",
-      "versao": "0.3.4",
+      "versao": "0.5.1",
       "pagina": "",
       "descricao": {
         "pt": "Trabalhe de guincho: atenda chamados, resgate carros, suba de nível e conquiste o caminhão-guincho.",
@@ -36,12 +36,12 @@
         "es": "Trabaja con la grúa: atiende llamadas, rescata coches, sube de nivel y consigue el camión grúa."
       },
       "novidades": {
-        "pt": "Primeira versão pública.",
-        "en": "First public release.",
-        "es": "Primera versión pública."
+        "pt": "6 níveis, carros raros e de luxo, seguro, rádio, pátio próprio, motorista contratado e álbum. Carregamento manual com rampa e cabo para carro que não liga. O carro fica preso sozinho ao subir no reboque, e a entrega no pátio é com um botão só.",
+        "en": "6 levels, rare and luxury cars, insurance, radio, your own yard, a hired driver and an album. Manual loading with a ramp, plus a winch cable for cars that won't start. The car locks itself once it is on the trailer, and handing it over at the yard takes a single button.",
+        "es": "6 niveles, autos raros y de lujo, seguro, radio, patio propio, conductor contratado y álbum. Carga manual con rampa y cable para autos que no encienden. El auto queda asegurado solo al subir al remolque, y la entrega en el patio es con un solo botón."
       },
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/guincho-0.3.4/Guincho-0.3.4.zip",
-      "sha256": "bb7172a39c2448ae4c1cb522db626b1d614b82d81d9aaede054e1e1129a58308"
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/guincho-0.5.1/Guincho-0.5.1.zip",
+      "sha256": "e9e2f2f780cf5a5309372205a267de55a9be65655b16c8addabe975adb615d69"
     },
     {
       "id": "revenda",
