@@ -2,9 +2,9 @@
   "launcher": {
     "id": "launcher",
     "nome": "Fagotti Launcher",
-    "versao": "1.4.1",
-    "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/v1.4.1/FagottiLauncher.exe",
-    "sha256": "83ec1bc09aebe8248b2aa7fd28df5c5ddcc565643908a29b87e689a8431fc44e"
+    "versao": "1.4.2",
+    "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/v1.4.2/FagottiLauncher.exe",
+    "sha256": "76ff7049baa36e74c83c73b4e503f9b744dfb57169ade5bef9579abbaf2e3182"
   },
   "mods": [
     {

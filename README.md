@@ -2,13 +2,11 @@
 
 ![Fagotti Launcher](screenshot.jpg)
 
-Launcher for Fagotti's GTA VI mods (Palas Edition on PC). It finds the mods you have installed, tells you when there is a new version, shows the errors from your last game session and lets you turn each mod on or off.
+Launcher for Fagotti's GTA VI mods on PC. It finds the mods you have installed, tells you when there is a new version, shows the errors from your last game session and lets you turn each mod on or off.
 
 [Download the latest version](https://github.com/lucasfagotti/fagotti-launcher/releases/latest/download/FagottiLauncher.exe)
 
-**How to use:** put `FagottiLauncher.exe` in the same folder as `JOGAR COM MODS.bat` and open it. Start the game with `JOGAR COM MODS.bat`. The launcher opens by itself with the game and shows whether each mod loaded; close it whenever you want.
-
-**Using another launcher?** Put the contents of `motor-mods\mods` from the mod package in its mods folder. `FagottiLauncher.exe` goes with them and works from there.
+**How to use:** the launcher comes with every mod package. Install VISE, ViceHook and the mod as the package instructions explain, then start the game as usual. The launcher opens by itself with the game and shows whether each mod loaded; close it whenever you want.
 
 In the My mods tab you can turn a mod off without deleting anything. The launcher updates itself. Mods are only updated when you click Update, and the replaced files are kept in the `mods-antigos` folder.
 
@@ -18,11 +16,9 @@ Windows may warn you the first time, because the program has no paid signature.
 
 ## Português
 
-Launcher dos mods do Fagotti para GTA VI (Palas Edition no PC). Ele acha os mods instalados, avisa quando há versão nova, mostra os erros da última partida e deixa ligar ou desligar cada mod.
+Launcher dos mods do Fagotti para GTA VI no PC. Ele acha os mods instalados, avisa quando há versão nova, mostra os erros da última partida e deixa ligar ou desligar cada mod.
 
-**Como usar:** deixe o `FagottiLauncher.exe` na mesma pasta do `JOGAR COM MODS.bat` e abra. O jogo continua abrindo pelo `JOGAR COM MODS.bat`. O launcher abre sozinho junto com o jogo e mostra se cada mod carregou; feche quando quiser.
-
-**Usa outro lançador?** Ponha o conteúdo de `motor-mods\mods` do pacote do mod na pasta de mods dele. O `FagottiLauncher.exe` vai junto e funciona dali.
+**Como usar:** o launcher vem em todos os pacotes dos mods. Instale o VISE, o ViceHook e o mod como explicam as instruções do pacote e abra o jogo como sempre. O launcher abre sozinho junto com o jogo e mostra se cada mod carregou; feche quando quiser.
 
 Na aba Meus mods dá para desligar um mod sem apagar nada. O launcher se atualiza sozinho. Os mods só são atualizados quando você clica em Atualizar, e os arquivos trocados ficam guardados na pasta `mods-antigos`.
 
@@ -32,11 +28,9 @@ O Windows pode mostrar um aviso na primeira vez, porque o programa não tem assi
 
 ## Español
 
-Launcher de los mods de Fagotti para GTA VI (Palas Edition en PC). Encuentra los mods instalados, avisa cuando hay una versión nueva, muestra los errores de la última partida y te deja activar o desactivar cada mod.
+Launcher de los mods de Fagotti para GTA VI en PC. Encuentra los mods instalados, avisa cuando hay una versión nueva, muestra los errores de la última partida y te deja activar o desactivar cada mod.
 
-**Cómo usarlo:** deja `FagottiLauncher.exe` en la misma carpeta que `JOGAR COM MODS.bat` y ábrelo. El juego se sigue abriendo con `JOGAR COM MODS.bat`. El launcher se abre solo junto con el juego y muestra si cada mod cargó; ciérralo cuando quieras.
-
-**¿Usas otro lanzador?** Pon el contenido de `motor-mods\mods` del paquete del mod en su carpeta de mods. `FagottiLauncher.exe` va incluido y funciona desde ahí.
+**Cómo usarlo:** el launcher viene en todos los paquetes de los mods. Instala VISE, ViceHook y el mod como explican las instrucciones del paquete y abre el juego como siempre. El launcher se abre solo junto con el juego y muestra si cada mod cargó; ciérralo cuando quieras.
 
 En la pestaña Mis mods puedes desactivar un mod sin borrar nada. El launcher se actualiza solo. Los mods solo se actualizan cuando haces clic en Actualizar, y los archivos reemplazados quedan guardados en la carpeta `mods-antigos`.
 
