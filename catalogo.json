@@ -2,9 +2,9 @@
   "launcher": {
     "id": "launcher",
     "nome": "Fagotti Launcher",
-    "versao": "1.2.0",
-    "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/v1.2.0/FagottiLauncher.exe",
-    "sha256": "fd891891674a4fb3f3c59c3bbac7b76cb0fedf5afb9b4186474fec2dcfd9a3c2"
+    "versao": "1.3.0",
+    "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/v1.3.0/FagottiLauncher.exe",
+    "sha256": "1e33c4abf156b7a48b1e48da7fcbf449258b0123eb32d16bac3a2acf5d996bce"
   },
   "mods": [
     {
@@ -61,5 +61,15 @@
       "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/revenda-0.1.0/Revenda-0.1.0.zip",
       "sha256": "8d78d01641fcec3e620ca7eb579c244a57930006084e1bc60682e0099cf34426"
     }
-  ]
+  ],
+  "suporte": {
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeDnM4xUL5oobh53A0gQqtCpiyrksgmhw1CgacOabyXwa6Yqw/formResponse",
+    "campos": {
+      "tipo": "entry.1480026006",
+      "mod": "entry.1695725260",
+      "texto": "entry.549110792",
+      "contato": "entry.460056139",
+      "relatorio": "entry.1812828059"
+    }
+  }
 }
