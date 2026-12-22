@@ -10,14 +10,14 @@
     {
       "id": "caminhoneiro",
       "nome": "Trucker Company",
-      "versao": "0.6.1",
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.6.1/Caminhoneiro-0.6.1.zip",
-      "sha256": "3691b7e1e020ff42c000ad0741ac0f8896194501e152449c426e8503e64ec2fa",
+      "versao": "0.7.1",
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.7.1/Caminhoneiro-0.7.1.zip",
+      "sha256": "dae357e4c7d27995de3fe77111272a73878c9119a7513261c66c8a7906af2da0",
       "pagina": "",
       "novidades": {
-        "pt": "Os carros agora ficam certos em cima da carreta, o celular foi redesenhado com abas e o launcher vem junto.",
-        "en": "Cars now sit properly on the trailer, the phone app was redesigned with tabs, and the launcher is included.",
-        "es": "Los coches ahora quedan bien colocados en el remolque, la app del móvil fue rediseñada con pestañas y el launcher viene incluido."
+        "pt": "Carreira em 4 fases, 5 habilidades, curso de carga perigosa e a meta de virar o Rei da Estrada. Frete de volta sem descer do caminhão, demanda que muda por região e motoristas com salário e caminhão próprios. App do celular com fotos. Os fretes pagam menos e as melhores cargas liberam por fase; o que você já comprou continua seu.",
+        "en": "A 4-stage career, 5 skills, a hazmat course and one big goal: become King of the Road. Return loads without leaving the truck, demand that changes by region, and drivers with their own salary and truck. The phone app now has photos. Loads pay less and the best cargo unlocks by stage; everything you already bought is still yours.",
+        "es": "Carrera en 4 fases, 5 habilidades, curso de carga peligrosa y una gran meta: ser el Rey de la Carretera. Fletes de vuelta sin bajar del camión, demanda que cambia por región y conductores con su propio salario y camión. La app del teléfono ahora tiene fotos. Los fletes pagan menos y las mejores cargas se desbloquean por fase; lo que ya compraste sigue siendo tuyo."
       },
       "descricao": {
         "pt": "Monte sua transportadora: crie a companhia, alugue ou compre sedes, contrate motoristas e entregue cargas por todo o mapa.",
