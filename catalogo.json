@@ -12,7 +12,7 @@
       "nome": "Trucker Company",
       "versao": "0.6.1",
       "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.6.1/Caminhoneiro-0.6.1.zip",
-      "sha256": "0e3b19d5e20414c6fda138195bd2102bd7e0043a245c3ea08448c96037b28c1a",
+      "sha256": "2237c407ca4b074942c0b32dd9db4863539dd10121e792006183c6822b034429",
       "pagina": "",
       "novidades": {
         "pt": "Os carros agora ficam certos em cima da carreta, o celular foi redesenhado com abas e o launcher vem junto.",
@@ -41,7 +41,7 @@
         "es": "Primera versión pública."
       },
       "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/guincho-0.3.4/Guincho-0.3.4.zip",
-      "sha256": "14b019732f8227a602284a05d5ae1650d04be97df43af58e197dbe80c09880df"
+      "sha256": "3d1421d9150003fcb452f0c887c0de2e5aaf4c2660804c8195c6783e69f30437"
     },
     {
       "id": "revenda",
@@ -59,7 +59,7 @@
         "es": "Primera versión pública."
       },
       "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/revenda-0.1.0/Revenda-0.1.0.zip",
-      "sha256": "73c94281f5080af095b8fd4c0914a20dc4148c7dd64205d2b79fc2c1a1a531d3"
+      "sha256": "d6b6896618dedd6f030acc8d55176cee183fa9e9d03231c796af4fcfc295f92c"
     }
   ],
   "suporte": {
