@@ -12,7 +12,7 @@
       "nome": "Trucker Company",
       "versao": "0.7.1",
       "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.7.1/Caminhoneiro-0.7.1.zip",
-      "sha256": "30149df784c05d4bc5a291f7c58596e6a7e84abb11dd6da1e32d986c7f3f9c63",
+      "sha256": "1530f54dcc25a6a5e3bd7b3097b41526577078a324e9ea538d3180182ed77460",
       "pagina": "",
       "novidades": {
         "pt": "Carreira em 4 fases, 5 habilidades, curso de carga perigosa e a meta de virar o Rei da Estrada. Frete de volta sem descer do caminhão, demanda que muda por região e motoristas com salário e caminhão próprios. App do celular com fotos. Os fretes pagam menos e as melhores cargas liberam por fase; o que você já comprou continua seu.",
@@ -41,7 +41,7 @@
         "es": "6 niveles, autos raros y de lujo, seguro, radio, patio propio, conductor contratado y álbum. Carga manual con rampa y cable para autos que no encienden. El auto queda asegurado solo al subir al remolque, y la entrega en el patio es con un solo botón."
       },
       "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/guincho-0.5.1/Guincho-0.5.1.zip",
-      "sha256": "e9e2f2f780cf5a5309372205a267de55a9be65655b16c8addabe975adb615d69"
+      "sha256": "8a8fd6e54a9a96d7e5223de5f40521595df690b8053a995fb46603b4ca2642f0"
     },
     {
       "id": "revenda",
@@ -59,7 +59,7 @@
         "es": "Carrera de 5 niveles, encargos de clientes que pagan más, colección de 14 clásicos con premios y caja del taller. La app del teléfono ahora tiene tema oscuro y fotos."
       },
       "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/revenda-0.3.0/Revenda-0.3.0.zip",
-      "sha256": "235a890845932a3b32ecc76eed1fc5cadc58aa8d50ed11a1d3d9c6ef73047b1d"
+      "sha256": "a062520d5a32fb271f22696957a40730ce7956bd141d401b49a043a4487752ab"
     }
   ],
   "suporte": {
