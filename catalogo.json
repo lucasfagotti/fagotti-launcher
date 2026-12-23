@@ -10,14 +10,14 @@
     {
       "id": "caminhoneiro",
       "nome": "Trucker Company",
-      "versao": "0.9.0",
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.9.0/Caminhoneiro-0.9.0.zip",
-      "sha256": "a4377ad60ffb2e1988129a78a518f02c26ef975d74b474741b8f7de4ff8be7a8",
+      "versao": "0.9.1",
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.9.1/Caminhoneiro-0.9.1.zip",
+      "sha256": "9ffde03889aae1ce8f7c6c7c163cda812682d8d72cf520ed89c868b720d1af76",
       "pagina": "",
       "novidades": {
-        "pt": "Turnos e metas do dia, leilão de contratos, cargas especiais com licença, diesel, fiscal, pneu furado, ladrões de carga e faixa de parada na entrega.",
-        "en": "Shifts and daily goals, contract auctions, special cargo with licences, diesel, road inspections, flat tyres, cargo thieves and a painted parking lane at delivery.",
-        "es": "Turnos y metas del día, subastas de contratos, cargas especiales con licencia, diésel, inspecciones, pinchazos, ladrones de carga y zona pintada para aparcar en la entrega."
+        "pt": "Corrigido: em alguns PCs o dinheiro não entrava nem saía da conta. Agora funciona em qualquer instalação, e a instalação ficou mais simples: além do jogo, só o VISE e o Visual C++.",
+        "en": "Fixed: on some PCs money never reached or left your account. It now works with any install, and setup is simpler: besides the game you only need VISE and Visual C++.",
+        "es": "Corregido: en algunos PC el dinero no entraba ni salía de la cuenta. Ahora funciona en cualquier instalación, y es más simple: además del juego solo necesitas VISE y Visual C++."
       },
       "descricao": {
         "pt": "Monte sua transportadora: crie a companhia, alugue ou compre sedes, contrate motoristas e entregue cargas por todo o mapa.",
