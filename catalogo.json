@@ -10,14 +10,14 @@
     {
       "id": "caminhoneiro",
       "nome": "Trucker Company",
-      "versao": "0.7.1",
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.7.1/Caminhoneiro-0.7.1.zip",
-      "sha256": "1530f54dcc25a6a5e3bd7b3097b41526577078a324e9ea538d3180182ed77460",
+      "versao": "0.9.0",
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.9.0/Caminhoneiro-0.9.0.zip",
+      "sha256": "a4377ad60ffb2e1988129a78a518f02c26ef975d74b474741b8f7de4ff8be7a8",
       "pagina": "",
       "novidades": {
-        "pt": "Carreira em 4 fases, 5 habilidades, curso de carga perigosa e a meta de virar o Rei da Estrada. Frete de volta sem descer do caminhão, demanda que muda por região e motoristas com salário e caminhão próprios. App do celular com fotos. Os fretes pagam menos e as melhores cargas liberam por fase; o que você já comprou continua seu.",
-        "en": "A 4-stage career, 5 skills, a hazmat course and one big goal: become King of the Road. Return loads without leaving the truck, demand that changes by region, and drivers with their own salary and truck. The phone app now has photos. Loads pay less and the best cargo unlocks by stage; everything you already bought is still yours.",
-        "es": "Carrera en 4 fases, 5 habilidades, curso de carga peligrosa y una gran meta: ser el Rey de la Carretera. Fletes de vuelta sin bajar del camión, demanda que cambia por región y conductores con su propio salario y camión. La app del teléfono ahora tiene fotos. Los fletes pagan menos y las mejores cargas se desbloquean por fase; lo que ya compraste sigue siendo tuyo."
+        "pt": "Turnos e metas do dia, leilão de contratos, cargas especiais com licença, diesel, fiscal, pneu furado, ladrões de carga e faixa de parada na entrega.",
+        "en": "Shifts and daily goals, contract auctions, special cargo with licences, diesel, road inspections, flat tyres, cargo thieves and a painted parking lane at delivery.",
+        "es": "Turnos y metas del día, subastas de contratos, cargas especiales con licencia, diésel, inspecciones, pinchazos, ladrones de carga y zona pintada para aparcar en la entrega."
       },
       "descricao": {
         "pt": "Monte sua transportadora: crie a companhia, alugue ou compre sedes, contrate motoristas e entregue cargas por todo o mapa.",
