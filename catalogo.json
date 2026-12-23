@@ -28,7 +28,7 @@
     {
       "id": "guincho",
       "nome": "Tow Truck",
-      "versao": "0.9.0",
+      "versao": "0.9.1",
       "pagina": "",
       "descricao": {
         "pt": "Trabalhe de guincho: atenda chamados, resgate carros, suba de nível e conquiste o caminhão-guincho.",
@@ -36,12 +36,12 @@
         "es": "Trabaja con la grúa: atiende llamadas, rescata coches, sube de nivel y consigue el camión grúa."
       },
       "novidades": {
-        "pt": "Donos que reagem, rival na estrada, 5 tipos de socorro, contratos da polícia, seguradora e concessionária, carro da semana, turnos e 7 lugares novos, com becos difíceis.",
-        "en": "Owners who react, a rival tow truck, 5 kinds of roadside help, police, insurance and dealership contracts, car of the week, shifts and 7 new places, including tricky alleys.",
-        "es": "Dueños que reaccionan, un rival en la ruta, 5 tipos de auxilio, contratos de policía, aseguradora y concesionaria, auto de la semana, turnos y 7 lugares nuevos con callejones difíciles."
+        "pt": "Corrigido: em alguns PCs o dinheiro não entrava nem saía da conta. Agora funciona em qualquer instalação, e a instalação ficou mais simples: além do jogo, só o VISE e o Visual C++.",
+        "en": "Fixed: on some PCs money never reached or left your account. It now works with any install, and setup is simpler: besides the game you only need VISE and Visual C++.",
+        "es": "Corregido: en algunos PC el dinero no entraba ni salía de la cuenta. Ahora funciona en cualquier instalación, y es más simple: además del juego solo necesitas VISE y Visual C++."
       },
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/guincho-0.9.0/Guincho-0.9.0.zip",
-      "sha256": "a203f6bec152eee36b369805871d33d90d555d6693e09121782ce7501b7416fc"
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/guincho-0.9.1/Guincho-0.9.1.zip",
+      "sha256": "e5aa59696f583deee754b56bc9b6163ba1b01fb8b091ba5ae5c5c78e1f66c153"
     },
     {
       "id": "revenda",
