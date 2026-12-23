@@ -10,14 +10,14 @@
     {
       "id": "caminhoneiro",
       "nome": "Trucker Company",
-      "versao": "0.9.1",
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.9.1/Caminhoneiro-0.9.1.zip",
-      "sha256": "9ffde03889aae1ce8f7c6c7c163cda812682d8d72cf520ed89c868b720d1af76",
+      "versao": "0.9.2",
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.9.2/Caminhoneiro-0.9.2.zip",
+      "sha256": "839909cd8c3ec72aac060de9aa5fa53d71556d1651bbb31cb8c8247e7f80cd4d",
       "pagina": "",
       "novidades": {
-        "pt": "Corrigido: em alguns PCs o dinheiro não entrava nem saía da conta. Agora funciona em qualquer instalação, e a instalação ficou mais simples: além do jogo, só o VISE e o Visual C++.",
-        "en": "Fixed: on some PCs money never reached or left your account. It now works with any install, and setup is simpler: besides the game you only need VISE and Visual C++.",
-        "es": "Corregido: en algunos PC el dinero no entraba ni salía de la cuenta. Ahora funciona en cualquier instalación, y es más simple: además del juego solo necesitas VISE y Visual C++."
+        "pt": "App do celular novo: uma lista por página, sem abas. Entregas, leilões e avisos urgentes ficam no topo, os lados passam para o próximo caminhão ou motorista, e toda compra pede confirmação.",
+        "en": "New phone app: one list per page, no tabs. Deliveries, auctions and urgent alerts are at the top, left and right move to the next truck or driver, and every purchase asks for confirmation.",
+        "es": "Nueva app del teléfono: una lista por página, sin pestañas. Entregas, subastas y avisos urgentes van arriba, los lados pasan al siguiente camión o conductor, y cada compra pide confirmación."
       },
       "descricao": {
         "pt": "Monte sua transportadora: crie a companhia, alugue ou compre sedes, contrate motoristas e entregue cargas por todo o mapa.",
