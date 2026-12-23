@@ -46,7 +46,7 @@
     {
       "id": "revenda",
       "nome": "Car Flipping",
-      "versao": "0.6.0",
+      "versao": "0.9.0",
       "pagina": "",
       "descricao": {
         "pt": "Compre oficinas, reforme carros e venda por mais.",
@@ -54,12 +54,12 @@
         "es": "Compra talleres, restaura coches y véndelos por más."
       },
       "novidades": {
-        "pt": "Tela de tunagem dentro da sua oficina, com prévia no carro antes de pagar: pintura, rodas, motor, para-choque, aerofólio, vidro escuro e interior (os extras nas oficinas mais caras). Pátio com vários carros, carro que não liga vem de guincho, e carro exposto recebe ofertas até 30% maiores.",
-        "en": "Tuning screen inside your own garage, with a preview on the car before you pay: paint, wheels, engine, bumpers, spoiler, tinted windows and interior (the extras come with the pricier garages). Yards that hold several cars, dead cars that need a tow, and cars on display get offers up to 30% higher.",
-        "es": "Pantalla de tuning en tu propio taller, con vista previa en el coche antes de pagar: pintura, ruedas, motor, parachoques, alerón, lunas tintadas e interior (los extras, en los talleres más caros). Patio con varios coches, los que no arrancan llegan en grúa, y los coches expuestos reciben ofertas hasta un 30% mayores."
+        "pt": "Clientes de verdade na oficina: negocie, conte os defeitos e veja o carro ir embora. Inspeção antes de comprar, estoque de peças, vagas extras, leilão, turnos e avaliações.",
+        "en": "Real customers at the garage: haggle, disclose defects and watch the car drive away. Pre-purchase inspection, parts stock, extra spots, auctions, shifts and reviews.",
+        "es": "Clientes de verdad en el taller: negocia, cuenta los defectos y mira el auto irse. Inspección antes de comprar, stock de piezas, plazas extra, subastas, turnos y reseñas."
       },
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/revenda-0.6.0/Revenda-0.6.0.zip",
-      "sha256": "be5657f70cd41a435a1b51e20b51619c9c0780c292b3c36e2f578ef977cfa62c"
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/revenda-0.9.0/Revenda-0.9.0.zip",
+      "sha256": "e0e6b6155bd841e0bc5913058a8ee4a6025671de17326ccb803ceb7f01cdcd76"
     }
   ],
   "suporte": {
