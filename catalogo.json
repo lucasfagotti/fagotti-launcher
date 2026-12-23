@@ -46,7 +46,7 @@
     {
       "id": "revenda",
       "nome": "Car Flipping",
-      "versao": "0.9.0",
+      "versao": "0.9.1",
       "pagina": "",
       "descricao": {
         "pt": "Compre oficinas, reforme carros e venda por mais.",
@@ -54,12 +54,12 @@
         "es": "Compra talleres, restaura coches y véndelos por más."
       },
       "novidades": {
-        "pt": "Clientes de verdade na oficina: negocie, conte os defeitos e veja o carro ir embora. Inspeção antes de comprar, estoque de peças, vagas extras, leilão, turnos e avaliações.",
-        "en": "Real customers at the garage: haggle, disclose defects and watch the car drive away. Pre-purchase inspection, parts stock, extra spots, auctions, shifts and reviews.",
-        "es": "Clientes de verdad en el taller: negocia, cuenta los defectos y mira el auto irse. Inspección antes de comprar, stock de piezas, plazas extra, subastas, turnos y reseñas."
+        "pt": "Corrigido: em alguns PCs não dava para comprar oficina nem carro. Agora funciona em qualquer instalação, e a instalação ficou mais simples: além do jogo, só o VISE e o Visual C++.",
+        "en": "Fixed: on some PCs you could not buy a shop or a car. It now works with any install, and setup is simpler: besides the game you only need VISE and Visual C++.",
+        "es": "Corregido: en algunos PC no se podía comprar taller ni coche. Ahora funciona en cualquier instalación, y es más simple: además del juego solo necesitas VISE y Visual C++."
       },
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/revenda-0.9.0/Revenda-0.9.0.zip",
-      "sha256": "e0e6b6155bd841e0bc5913058a8ee4a6025671de17326ccb803ceb7f01cdcd76"
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/revenda-0.9.1/Revenda-0.9.1.zip",
+      "sha256": "87e31b4b5a291fc237d2e8d5c41adcdb41d67644313bb6e9458ec123a36da75a"
     }
   ],
   "suporte": {
