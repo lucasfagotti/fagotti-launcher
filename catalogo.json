@@ -46,7 +46,7 @@
     {
       "id": "revenda",
       "nome": "Car Flipping",
-      "versao": "0.3.0",
+      "versao": "0.6.0",
       "pagina": "",
       "descricao": {
         "pt": "Compre oficinas, reforme carros e venda por mais.",
@@ -54,12 +54,12 @@
         "es": "Compra talleres, restaura coches y véndelos por más."
       },
       "novidades": {
-        "pt": "Carreira de 5 níveis, encomendas de clientes que pagam mais, coleção de 14 clássicos com prêmios e caixa da oficina. App do celular em tema escuro, com fotos.",
-        "en": "A 5-level career, customer orders that pay more, a collection of 14 classics with rewards, and a garage cash box. The phone app now has a dark theme with photos.",
-        "es": "Carrera de 5 niveles, encargos de clientes que pagan más, colección de 14 clásicos con premios y caja del taller. La app del teléfono ahora tiene tema oscuro y fotos."
+        "pt": "Tela de tunagem dentro da sua oficina, com prévia no carro antes de pagar: pintura, rodas, motor, para-choque, aerofólio, vidro escuro e interior (os extras nas oficinas mais caras). Pátio com vários carros, carro que não liga vem de guincho, e carro exposto recebe ofertas até 30% maiores.",
+        "en": "Tuning screen inside your own garage, with a preview on the car before you pay: paint, wheels, engine, bumpers, spoiler, tinted windows and interior (the extras come with the pricier garages). Yards that hold several cars, dead cars that need a tow, and cars on display get offers up to 30% higher.",
+        "es": "Pantalla de tuning en tu propio taller, con vista previa en el coche antes de pagar: pintura, ruedas, motor, parachoques, alerón, lunas tintadas e interior (los extras, en los talleres más caros). Patio con varios coches, los que no arrancan llegan en grúa, y los coches expuestos reciben ofertas hasta un 30% mayores."
       },
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/revenda-0.3.0/Revenda-0.3.0.zip",
-      "sha256": "a062520d5a32fb271f22696957a40730ce7956bd141d401b49a043a4487752ab"
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/revenda-0.6.0/Revenda-0.6.0.zip",
+      "sha256": "be5657f70cd41a435a1b51e20b51619c9c0780c292b3c36e2f578ef977cfa62c"
     }
   ],
   "suporte": {
