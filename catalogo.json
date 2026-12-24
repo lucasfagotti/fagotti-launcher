@@ -10,14 +10,14 @@
     {
       "id": "caminhoneiro",
       "nome": "Trucker Company",
-      "versao": "0.9.2",
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.9.2/Caminhoneiro-0.9.2.zip",
-      "sha256": "839909cd8c3ec72aac060de9aa5fa53d71556d1651bbb31cb8c8247e7f80cd4d",
+      "versao": "0.9.3",
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.9.3/Caminhoneiro-0.9.3.zip",
+      "sha256": "509189f61e2fe7b7081c31339a70f03d784d298c5e594b9cae0b096644a3b4c3",
       "pagina": "",
       "novidades": {
-        "pt": "App do celular novo: uma lista por página, sem abas. Entregas, leilões e avisos urgentes ficam no topo, os lados passam para o próximo caminhão ou motorista, e toda compra pede confirmação.",
-        "en": "New phone app: one list per page, no tabs. Deliveries, auctions and urgent alerts are at the top, left and right move to the next truck or driver, and every purchase asks for confirmation.",
-        "es": "Nueva app del teléfono: una lista por página, sin pestañas. Entregas, subastas y avisos urgentes van arriba, los lados pasan al siguiente camión o conductor, y cada compra pide confirmación."
+        "pt": "A seta direita não solta mais a carreta: agora só o E (ou o direcional do controle) solta, e ela fica solta até você dar ré de novo. Trocar o pneu conserta também os outros que furaram. Os postos ficam no mapa a viagem toda, com uma faixa pintada no chão mostrando onde parar para abastecer, e o aviso de diesel baixo diz qual posto e a distância.",
+        "en": "The right arrow key no longer detaches the trailer: only E (or the controller D-pad) does, and it stays detached until you back up to it again. Changing the tire also fixes any other flat ones. Gas stations stay on the map for the whole trip, with a painted area showing where to stop to refuel, and the low diesel warning tells you which station and how far.",
+        "es": "La flecha derecha ya no suelta el remolque: ahora solo lo hace la E (o la cruceta del control), y queda suelto hasta que retrocedas otra vez. Cambiar la llanta también repara las otras ponchadas. Las gasolineras se ven en el mapa durante todo el viaje, con una franja pintada que muestra dónde parar, y el aviso de diésel bajo dice qué gasolinera y a qué distancia."
       },
       "descricao": {
         "pt": "Monte sua transportadora: crie a companhia, alugue ou compre sedes, contrate motoristas e entregue cargas por todo o mapa.",
