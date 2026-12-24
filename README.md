@@ -39,3 +39,7 @@ Si algo falla, abre la pestaña Soporte, cuenta qué pasó y haz clic en Enviar.
 Windows puede mostrar un aviso la primera vez, porque el programa no tiene firma de pago.
 
 Title font: [Anton](https://fonts.google.com/specimen/Anton), SIL Open Font License (ANTON-OFL.txt).
+
+## Support
+
+Enjoying the mods? They're free and always will be. If you want to support development, you can buy me a coffee: https://ko-fi.com/fagotti
