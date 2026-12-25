@@ -10,14 +10,14 @@
     {
       "id": "caminhoneiro",
       "nome": "Trucker Company",
-      "versao": "0.9.4",
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.9.4/Caminhoneiro-0.9.4.zip",
-      "sha256": "d51b9aa9cffd7a749ae28b56525b8fc13085aaceff26ad2b8f4b4b9fc2d63895",
+      "versao": "0.9.5",
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.9.5/Caminhoneiro-0.9.5.zip",
+      "sha256": "3871918919047731278202305d3b34c678dce096b08f74c18fb1eee11aebee8c",
       "pagina": "",
       "novidades": {
-        "pt": "Idioma mais fácil de achar: a linha Idioma agora aparece na tela inicial do app Caminhoneiro (última linha), além de Ajustes. Escolha português, inglês ou espanhol e fica salvo. Os leia-mes explicam onde trocar e avisam que o idioma do Fagotti Launcher não muda o do mod.",
-        "en": "Language is easier to find: the Idioma (Language) line is now on the home screen of the Caminhoneiro phone app (last line), as well as in Settings. Pick Portuguese, English or Spanish and it stays saved. The readmes explain where to change it and that the Fagotti Launcher language does not change the mod language.",
-        "es": "El idioma es más fácil de encontrar: la línea Idioma ahora aparece en la pantalla inicial de la app Caminhoneiro (última línea), además de en Ajustes. Elige portugués, inglés o español y queda guardado. Los archivos léeme explican dónde cambiarlo y avisan que el idioma del Fagotti Launcher no cambia el del mod."
+        "pt": "Piloto automático: o caminhão dirige sozinho até perto do destino, com a carreta. Mexeu no volante ou no freio, você assume na hora. Libera no nível 2. A voz do GPS avisa as curvas em português, inglês e espanhol. O caminhão fica onde você estacionou, mesmo fechando o jogo, e cada um ganha experiência própria. Tombou ou ficou preso? Chame o guincho pelo app sem perder a entrega. Na reserva o motor falha. Dirigir cansa: durma em um dos 10 motéis. Dá para começar o jogo no escritório.",
+        "en": "Autopilot: the truck drives itself close to the destination, trailer included. Steer or brake and you take over at once. Unlocks at level 2. The GPS voice calls out turns in English, Portuguese and Spanish. Your truck stays where you parked it, even after you quit, and each one earns its own experience. Tipped over or stuck? Call a tow from the app and keep the delivery. On low fuel the engine sputters. Driving tires you out: sleep at one of 10 motels. You can start the game in your office.",
+        "es": "Piloto automático: el camión maneja solo hasta cerca del destino, con el remolque. Mueve el volante o frena y tomas el control. Se desbloquea en el nivel 2. La voz del GPS avisa las curvas en español, inglés y portugués. El camión queda donde lo estacionaste, aunque cierres el juego, y cada uno gana experiencia. ¿Volcaste? Llama a la grúa desde la app sin perder la entrega. En reserva el motor falla. Manejar cansa: duerme en uno de 10 moteles. Puedes empezar en la oficina."
       },
       "descricao": {
         "pt": "Monte sua transportadora: crie a companhia, alugue ou compre sedes, contrate motoristas e entregue cargas por todo o mapa.",
