@@ -28,7 +28,7 @@
     {
       "id": "guincho",
       "nome": "Tow Truck",
-      "versao": "0.9.4",
+      "versao": "0.9.5",
       "pagina": "",
       "descricao": {
         "pt": "Trabalhe de guincho: atenda chamados, resgate carros, suba de nível e conquiste o caminhão-guincho.",
@@ -36,12 +36,12 @@
         "es": "Trabaja con la grúa: atiende llamadas, rescata coches, sube de nivel y consigue el camión grúa."
       },
       "novidades": {
-        "pt": "Correção importante: o carro preso de ré no reboque ficava torto. Agora fica reto. Novidades: caminhão prancha no nível 5, com lotes de dois carros: baixe a rampa e puxe cada um pelo cabo. Mais de 90 lugares para buscar carros e 11 pátios de entrega pelo mapa todo, com centenas de rotas. Um motorista traz o seu guincho dirigindo até você. Inspecione o carro antes de levar: paga mais e pode revelar documentos ou um rastreador. Carros do trânsito quebram perto de você e viram chamado. Os clientes do socorro têm paciência, dão gorjeta e nota, e o VIP só chama quem atende bem. Os carros dos chamados nascem em lugares melhores.",
-        "en": "Important fix: a car loaded backwards on the trailer ended up crooked. Now it sits straight. New: a flatbed truck at level 5, with batches of two cars: lower the ramp and winch each one up. More than 90 pickup spots and 11 delivery yards across the map, for hundreds of routes. A driver brings your tow vehicle to you. Inspect the car before you take it: it pays more and can turn up documents or a tracker. Cars in traffic break down near you and become jobs. Roadside customers have patience, tip you and rate you, and the VIP only calls drivers with good ratings. Job cars now appear in better spots.",
-        "es": "Corrección importante: el auto cargado de reversa en el remolque quedaba torcido. Ahora queda derecho. Novedades: camión plataforma en el nivel 5, con lotes de dos autos: baja la rampa y sube cada uno con el cable. Más de 90 lugares para recoger autos y 11 patios de entrega por todo el mapa, con cientos de rutas. Un conductor te trae tu grúa manejando. Inspecciona el auto antes de llevarlo: paga más y puede revelar documentos o un rastreador. Los autos del tráfico se averían cerca de ti y se vuelven servicios. Los clientes de auxilio tienen paciencia, dan propina y te califican, y el VIP solo llama a quien atiende bien. Los autos de los servicios aparecen en mejores lugares."
+        "pt": "Corrigido: a picape ou a prancha podia capotar ou voar ao pegar um chamado logo depois do outro. Mapa mais claro: seu guincho, o carro para recuperar, o dono e o motorista parado ganharam cada um o seu ícone, no mapa, no minimapa e na bússola.",
+        "en": "Fixed: the pickup or the flatbed could flip or fly off when you took one job right after another. A clearer map: your tow vehicle, the car to recover, its owner and the stranded driver each have their own icon on the map, the minimap and the compass.",
+        "es": "Corregido: la camioneta o la plataforma podía volcar o salir volando al tomar un servicio justo después de otro. Mapa más claro: tu grúa, el auto para recuperar, su dueño y el conductor varado tienen cada uno su propio icono en el mapa, el minimapa y la brújula."
       },
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/guincho-0.9.4/Guincho-0.9.4.zip",
-      "sha256": "fcc9493e3207636b690db25ae9da2e931077dea1b75db1ec63a2c154d8c619ba"
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/guincho-0.9.5/Guincho-0.9.5.zip",
+      "sha256": "afe62cd0b804d3c116b7bf22bb28eb1ba328fa44e9d433c25b795d7180e217bf"
     },
     {
       "id": "revenda",

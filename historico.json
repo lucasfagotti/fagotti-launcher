@@ -1,6 +1,17 @@
 {
   "versoes": [
     {
+      "id": "guincho",
+      "nome": "Tow Truck",
+      "versao": "0.9.5",
+      "data": "2026-12-25",
+      "novidades": {
+        "pt": "Corrigido: a picape ou a prancha podia capotar ou voar ao pegar um chamado logo depois do outro. Mapa mais claro: seu guincho, o carro para recuperar, o dono e o motorista parado ganharam cada um o seu ícone, no mapa, no minimapa e na bússola.",
+        "en": "Fixed: the pickup or the flatbed could flip or fly off when you took one job right after another. A clearer map: your tow vehicle, the car to recover, its owner and the stranded driver each have their own icon on the map, the minimap and the compass.",
+        "es": "Corregido: la camioneta o la plataforma podía volcar o salir volando al tomar un servicio justo después de otro. Mapa más claro: tu grúa, el auto para recuperar, su dueño y el conductor varado tienen cada uno su propio icono en el mapa, el minimapa y la brújula."
+      }
+    },
+    {
       "id": "caminhoneiro",
       "nome": "Trucker Company",
       "versao": "0.9.6",
