@@ -46,7 +46,7 @@
     {
       "id": "revenda",
       "nome": "Car Flipping",
-      "versao": "0.9.2",
+      "versao": "0.9.3",
       "pagina": "",
       "descricao": {
         "pt": "Compre oficinas, reforme carros e venda por mais.",
@@ -54,12 +54,12 @@
         "es": "Compra talleres, restaura coches y véndelos por más."
       },
       "novidades": {
-        "pt": "App do celular novo: uma lista por página, sem abas. O que precisa de você fica no topo, os lados passam para o próximo carro, e toda compra pede confirmação.",
-        "en": "New phone app: one list per page, no tabs. What needs you is at the top, left and right move to the next car, and every purchase asks for confirmation.",
-        "es": "Nueva app del teléfono: una lista por página, sin pestañas. Lo que te necesita va arriba, los lados pasan al siguiente coche, y cada compra pide confirmación."
+        "pt": "O leia-me agora explica como trocar o idioma: no celular do jogo, app Revenda, linha Idioma no fim da tela inicial. A escolha fica salva, e o idioma do Fagotti Launcher não muda o do mod.",
+        "en": "The readme now explains how to change the language: on the in-game phone, Car Flipping app, Idioma (Language) line at the bottom of the home screen. Your choice is saved, and the Fagotti Launcher language does not change the mod language.",
+        "es": "El léeme ahora explica cómo cambiar el idioma: en el teléfono del juego, app Reventa, línea Idioma al final de la pantalla inicial. La elección queda guardada, y el idioma del Fagotti Launcher no cambia el del mod."
       },
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/revenda-0.9.2/Revenda-0.9.2.zip",
-      "sha256": "194aba8743a05d67424ff1c8a70e32de6ebfc3a44215d76eeadd4e29b5a8e196"
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/revenda-0.9.3/Revenda-0.9.3.zip",
+      "sha256": "934fb1130d77902cf6f8357a5b722e129d3bf7669a95651730c94fe680cff0aa"
     }
   ],
   "suporte": {
