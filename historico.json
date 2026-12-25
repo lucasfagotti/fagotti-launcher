@@ -1,6 +1,17 @@
 {
   "versoes": [
     {
+      "id": "caminhoneiro",
+      "nome": "Trucker Company",
+      "versao": "0.9.6",
+      "data": "2026-12-25",
+      "novidades": {
+        "pt": "115 rotas novas, com mais 59 lugares para entregar no mapa todo. Mapa limpo: postos e motéis têm ícone próprio, e o minimapa mostra só o mais perto. Corrigido: no segundo serviço seguido o caminhão podia capotar sozinho.",
+        "en": "115 new routes, with 59 more places to deliver to across the map. Cleaner map: gas stations and motels have their own icons, and the minimap shows only the nearest one. Fixed: on the second job in a row the truck could flip over on its own.",
+        "es": "115 rutas nuevas, con 59 lugares más para entregar en todo el mapa. Mapa más limpio: gasolineras y moteles tienen su propio icono, y el minimapa muestra solo el más cercano. Corregido: en el segundo servicio seguido el camión podía volcar solo."
+      }
+    },
+    {
       "id": "revenda",
       "nome": "Car Flipping",
       "versao": "0.9.5",
