@@ -1,6 +1,17 @@
 {
   "versoes": [
     {
+      "id": "revenda",
+      "nome": "Car Flipping",
+      "versao": "0.9.5",
+      "data": "2026-12-25",
+      "novidades": {
+        "pt": "Mapa mais limpo: cada carro tem um ícone próprio no lugar da bolinha rosa, e o minimapa mostra só a oficina e o carro mais perto.",
+        "en": "Cleaner map: every car has its own icon instead of the pink dot, and the minimap shows only the nearest garage and car.",
+        "es": "Mapa más limpio: cada coche tiene su propio icono en lugar del punto rosa, y el minimapa muestra solo el taller y el coche más cercanos."
+      }
+    },
+    {
       "id": "launcher",
       "nome": "Fagotti Launcher",
       "versao": "1.7.0",

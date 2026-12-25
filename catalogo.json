@@ -46,7 +46,7 @@
     {
       "id": "revenda",
       "nome": "Car Flipping",
-      "versao": "0.9.4",
+      "versao": "0.9.5",
       "pagina": "",
       "descricao": {
         "pt": "Compre oficinas, reforme carros e venda por mais.",
@@ -54,12 +54,12 @@
         "es": "Compra talleres, restaura coches y véndelos por más."
       },
       "novidades": {
-        "pt": "Correção importante: com vários carros na oficina, o mod podia parar de funcionar. Não para mais. Novidades: contrate até 4 funcionários (lavador, mecânico, vendedora e comprador), que trabalham de verdade na oficina. Vá ver o carro antes de comprar e faça um test-drive: os defeitos aparecem enquanto você dirige. Até 3 pessoas disputam o mesmo carro e você escolhe quem atender. Os clientes lembram de como você os tratou, e os preços mudam com a procura. Peça para trazerem um carro seu até você. Levar um carro para a oficina agora demora alguns minutos.",
-        "en": "Important fix: with several cars at the garage, the mod could stop working. It no longer does. New: hire up to 4 employees (washer, mechanic, saleswoman and buyer) who really work at your garage. Go see a car before you buy it and take a test drive: its faults show up as you drive. Up to 3 people compete for the same car, and you pick who to deal with. Customers remember how you treated them, and prices move with demand. Have one of your cars brought to you. Taking a car to the garage now takes a few minutes.",
-        "es": "Corrección importante: con varios coches en el taller, el mod podía dejar de funcionar. Ya no pasa. Novedades: contrata hasta 4 empleados (lavador, mecánico, vendedora y comprador) que trabajan de verdad en tu taller. Ve a ver el coche antes de comprarlo y haz una prueba de manejo: los defectos aparecen mientras conduces. Hasta 3 personas compiten por el mismo coche y tú eliges a quién atender. Los clientes recuerdan cómo los trataste y los precios cambian con la demanda. Pide que te traigan uno de tus coches. Llevar un coche al taller ahora tarda unos minutos."
+        "pt": "Mapa mais claro: cada carro agora tem um ícone com desenho de carro (verde = seu, amarelo = à venda, azul = para buscar), no lugar da bolinha rosa. No minimapa e na bússola aparecem só a oficina e o carro mais perto, em tamanho menor; no mapa grande aparecem todos.",
+        "en": "Clearer map: every car now has an icon with a car on it (green = yours, yellow = for sale, blue = to pick up) instead of the pink dot. The minimap and compass show only the nearest garage and the nearest car, in a smaller size; the big map shows them all.",
+        "es": "Mapa más claro: cada coche tiene ahora un icono con el dibujo de un coche (verde = tuyo, amarillo = en venta, azul = por recoger) en lugar del punto rosa. En el minimapa y la brújula solo aparecen el taller y el coche más cercanos, en tamaño más pequeño; en el mapa grande aparecen todos."
       },
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/revenda-0.9.4/Revenda-0.9.4.zip",
-      "sha256": "bb2f2a367ccb03bcdd6c1319faee1cf61baeda28b9fbadd1ecb16a79ac8534c3"
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/revenda-0.9.5/Revenda-0.9.5.zip",
+      "sha256": "38fb7f5ac15627bc9cc73f6301c44d0ebd288d4d330303956ccbdd90e9e6b748"
     }
   ],
   "suporte": {
