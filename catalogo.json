@@ -28,7 +28,7 @@
     {
       "id": "guincho",
       "nome": "Tow Truck",
-      "versao": "0.9.6",
+      "versao": "0.9.7",
       "pagina": "",
       "descricao": {
         "pt": "Trabalhe de guincho: atenda chamados, resgate carros, suba de nível e conquiste o caminhão-guincho.",
@@ -36,12 +36,12 @@
         "es": "Trabaja con la grúa: atiende llamadas, rescata coches, sube de nivel y consigue el camión grúa."
       },
       "novidades": {
-        "pt": "Os apps de outros mods não parecem mais ter sumido: eles ficam no ícone \"+ Apps\" (antes \"Próxima página\"), e o jogo avisa isso uma vez. Você também pode abrir com F2, com o celular na mão. Corrigido: o app Guincho travava quando outro mod colocava a versão dele do celular por cima da nossa. Também mexemos no caso da picape ou do caminhão vazio que às vezes ficava parado na rua. Se ainda acontecer, conte para a gente.",
-        "en": "Apps from other mods no longer seem to disappear: they are inside the \"+ Apps\" icon (it used to be called \"Próxima página\"), and the game tells you so once. You can also press F2 with the phone in your hand. Fixed: the Tow Truck app froze when another mod put its own version of the phone over ours. We also changed how the mod handles the empty pickup or truck that was sometimes left standing in the road. If you still see it, please tell us.",
-        "es": "Las apps de otros mods ya no parecen haber desaparecido: están en el icono \"+ Apps\" (antes \"Próxima página\"), y el juego lo avisa una vez. También puedes abrirlo con F2, con el teléfono en la mano. Corregido: la app Grúa se bloqueaba cuando otro mod ponía su propia versión del teléfono encima de la nuestra. También cambiamos cómo el mod trata la camioneta o el camión vacío que a veces quedaba parado en la calle. Si todavía te pasa, cuéntanos."
+        "pt": "Corrigido: com alguns outros mods instalados, apertar \"Confirmar\" no app do celular podia não fazer nada ou acionar outro item da lista. Agora vale sempre o item que você escolheu.",
+        "en": "Fixed: with some other mods installed, pressing \"Confirm\" in the phone app could do nothing or trigger a different item in the list. Now it always applies to the item you chose.",
+        "es": "Corregido: con algunos otros mods instalados, pulsar \"Confirmar\" en la app del teléfono podía no hacer nada o activar otro elemento de la lista. Ahora siempre vale el elemento que elegiste."
       },
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/guincho-0.9.6/Guincho-0.9.6.zip",
-      "sha256": "2f5683855fdf81bf550b61c2dc1ec557d98562826cc332477a13d2ee7b1e9e27"
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/guincho-0.9.7/Guincho-0.9.7.zip",
+      "sha256": "3e0b226926e41b2922fb636988f5026b40f9677981b5125a2a814568f8de1298"
     },
     {
       "id": "revenda",
