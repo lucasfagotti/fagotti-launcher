@@ -10,14 +10,14 @@
     {
       "id": "caminhoneiro",
       "nome": "Trucker Company",
-      "versao": "0.9.8",
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.9.8/Caminhoneiro-0.9.8.zip",
-      "sha256": "3b73049bf5986eb54bfd59d2eb8ba12c341abaf4143cd2ef167d56fa8ecba746",
+      "versao": "0.9.9",
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.9.9/Caminhoneiro-0.9.9.zip",
+      "sha256": "618b106bb18d036ec6164e18a5a837a4e3ba8f434c06b40e4fdc90361818ef7b",
       "pagina": "",
       "novidades": {
-        "pt": "Corrigido: com alguns outros mods instalados, apertar \"Confirmar\" no app do celular podia não fazer nada ou acionar outro item da lista. Agora vale sempre o item que você escolheu.",
-        "en": "Fixed: with some other mods installed, pressing \"Confirm\" in the phone app could do nothing or trigger a different item in the list. Now it always applies to the item you chose.",
-        "es": "Corregido: con algunos otros mods instalados, pulsar \"Confirmar\" en la app del teléfono podía no hacer nada o activar otro elemento de la lista. Ahora siempre vale el elemento que elegiste."
+        "pt": "Corrigido: os apps dos seus outros mods voltaram para a tela do celular. Cada um tem o próprio ícone, e a segunda página funciona de novo, inclusive depois de abrir e fechar um app.",
+        "en": "Fixed: apps from your other mods are back on the phone screen. Each one has its own icon, and the second page works again, also after opening and closing an app.",
+        "es": "Corregido: las apps de tus otros mods vuelven a la pantalla del teléfono. Cada una tiene su propio icono, y la segunda página funciona de nuevo, también después de abrir y cerrar una app."
       },
       "descricao": {
         "pt": "Monte sua transportadora: crie a companhia, alugue ou compre sedes, contrate motoristas e entregue cargas por todo o mapa.",
