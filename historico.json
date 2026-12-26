@@ -1,6 +1,17 @@
 {
   "versoes": [
     {
+      "id": "revenda",
+      "nome": "Car Flipping",
+      "versao": "0.9.8",
+      "data": "2026-12-26",
+      "novidades": {
+        "pt": "Corrigido: os apps dos seus outros mods voltaram para a tela do celular. Cada um tem o próprio ícone, e a segunda página funciona de novo, inclusive depois de abrir e fechar um app.",
+        "en": "Fixed: apps from your other mods are back on the phone screen. Each one has its own icon, and the second page works again, also after opening and closing an app.",
+        "es": "Corregido: las apps de tus otros mods vuelven a la pantalla del teléfono. Cada una tiene su propio icono, y la segunda página funciona de nuevo, también después de abrir y cerrar una app."
+      }
+    },
+    {
       "id": "guincho",
       "nome": "Tow Truck",
       "versao": "0.9.8",
