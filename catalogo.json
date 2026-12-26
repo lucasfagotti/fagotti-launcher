@@ -10,14 +10,14 @@
     {
       "id": "caminhoneiro",
       "nome": "Trucker Company",
-      "versao": "0.9.6",
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.9.6/Caminhoneiro-0.9.6.zip",
-      "sha256": "6a1b77aac28b7b3f0b06e837a255445f3a0c9e8e7bd2c68ba1fffc3de1905998",
+      "versao": "0.9.7",
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.9.7/Caminhoneiro-0.9.7.zip",
+      "sha256": "9e4f12e5de2554fdfbba1ca64d956fd1b67f3b1468eb408e64220433ac9a13f2",
       "pagina": "",
       "novidades": {
-        "pt": "115 rotas novas: agora são mais 59 lugares para entregar no mapa todo, de fazendas, shoppings e cassinos a estaleiros, hospitais e as ilhas do sul. As 6 opções do balcão mudam a cada entrega. No começo aparecem as mais próximas, e a habilidade Longa distância abre o resto do mapa. Os lugares novos também valem no frete de volta, na encomenda especial e nas paradas da cegonha. Mapa limpo: postos e motéis ganharam ícone próprio (bomba e cama). O mapa grande mostra todos; o minimapa e a bússola, só o mais perto. Corrigido: o caminhão podia capotar ou voar ao pegar um serviço logo depois do outro.",
-        "en": "115 new routes: 59 more places to deliver to across the whole map, from farms, malls and casinos to shipyards, hospitals and the southern islands. The 6 options at the counter change after every delivery. You start with the closest ones, and the Long haul skill opens up the rest of the map. The new places also show up in return loads, special orders and car carrier stops. A cleaner map: gas stations and motels now have their own icons (a pump and a bed). The big map shows them all; the minimap and compass show only the nearest one. Fixed: the truck could flip or fly off when you took one job right after another.",
-        "es": "115 rutas nuevas: 59 lugares más para entregar en todo el mapa, desde granjas, centros comerciales y casinos hasta astilleros, hospitales y las islas del sur. Las 6 opciones del mostrador cambian con cada entrega. Al principio salen las más cercanas, y la habilidad de larga distancia abre el resto del mapa. Los lugares nuevos también cuentan en el flete de vuelta, el pedido especial y las paradas del portacoches. Mapa más limpio: gasolineras y moteles ya tienen su propio icono (surtidor y cama). El mapa grande los muestra todos; el minimapa y la brújula, solo el más cercano. Corregido: el camión podía volcar o salir volando al tomar un servicio justo después de otro."
+        "pt": "Os apps de outros mods não parecem mais ter sumido: eles ficam no ícone \"+ Apps\" (antes \"Próxima página\"), e o jogo avisa isso uma vez. Você também pode abrir com F2, com o celular na mão. Corrigido: o app Caminhoneiro travava quando outro mod colocava a versão dele do celular por cima da nossa. O mod também não guarda mais um veículo com alguém ao volante.",
+        "en": "Apps from other mods no longer seem to disappear: they are inside the \"+ Apps\" icon (it used to be called \"Próxima página\"), and the game tells you so once. You can also press F2 with the phone in your hand. Fixed: the Trucker Company app froze when another mod put its own version of the phone over ours. The mod also no longer stores a vehicle while someone is at the wheel.",
+        "es": "Las apps de otros mods ya no parecen haber desaparecido: están en el icono \"+ Apps\" (antes \"Próxima página\"), y el juego lo avisa una vez. También puedes abrirlo con F2, con el teléfono en la mano. Corregido: la app Camionero se bloqueaba cuando otro mod ponía su propia versión del teléfono encima de la nuestra. Además, el mod ya no guarda un vehículo con alguien al volante."
       },
       "descricao": {
         "pt": "Monte sua transportadora: crie a companhia, alugue ou compre sedes, contrate motoristas e entregue cargas por todo o mapa.",
