@@ -46,7 +46,7 @@
     {
       "id": "revenda",
       "nome": "Car Flipping",
-      "versao": "0.9.5",
+      "versao": "0.9.6",
       "pagina": "",
       "descricao": {
         "pt": "Compre oficinas, reforme carros e venda por mais.",
@@ -54,12 +54,12 @@
         "es": "Compra talleres, restaura coches y véndelos por más."
       },
       "novidades": {
-        "pt": "Mapa mais claro: cada carro agora tem um ícone com desenho de carro (verde = seu, amarelo = à venda, azul = para buscar), no lugar da bolinha rosa. No minimapa e na bússola aparecem só a oficina e o carro mais perto, em tamanho menor; no mapa grande aparecem todos.",
-        "en": "Clearer map: every car now has an icon with a car on it (green = yours, yellow = for sale, blue = to pick up) instead of the pink dot. The minimap and compass show only the nearest garage and the nearest car, in a smaller size; the big map shows them all.",
-        "es": "Mapa más claro: cada coche tiene ahora un icono con el dibujo de un coche (verde = tuyo, amarillo = en venta, azul = por recoger) en lugar del punto rosa. En el minimapa y la brújula solo aparecen el taller y el coche más cercanos, en tamaño más pequeño; en el mapa grande aparecen todos."
+        "pt": "Os apps de outros mods não parecem mais ter sumido: eles ficam no ícone \"+ Apps\" (antes \"Próxima página\"), e o jogo avisa isso uma vez. Você também pode abrir com F2, com o celular na mão. Corrigido: o app Revenda travava quando outro mod colocava a versão dele do celular por cima da nossa.",
+        "en": "Apps from other mods no longer seem to disappear: they are inside the \"+ Apps\" icon (it used to be called \"Próxima página\"), and the game tells you so once. You can also press F2 with the phone in your hand. Fixed: the Car Flipping app froze when another mod put its own version of the phone over ours.",
+        "es": "Las apps de otros mods ya no parecen haber desaparecido: están en el icono \"+ Apps\" (antes \"Próxima página\"), y el juego lo avisa una vez. También puedes abrirlo con F2, con el teléfono en la mano. Corregido: la app Reventa se bloqueaba cuando otro mod ponía su propia versión del teléfono encima de la nuestra."
       },
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/revenda-0.9.5/Revenda-0.9.5.zip",
-      "sha256": "38fb7f5ac15627bc9cc73f6301c44d0ebd288d4d330303956ccbdd90e9e6b748"
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/revenda-0.9.6/Revenda-0.9.6.zip",
+      "sha256": "f2912ad801e0bbf9334f40908af4af736db7c5d7d7352b97505f9c3036a4a812"
     }
   ],
   "suporte": {
