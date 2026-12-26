@@ -1,6 +1,17 @@
 {
   "versoes": [
     {
+      "id": "revenda",
+      "nome": "Car Flipping",
+      "versao": "0.9.7",
+      "data": "2026-12-25",
+      "novidades": {
+        "pt": "Corrigido: com alguns outros mods instalados, apertar \"Confirmar\" no app do celular podia não fazer nada ou acionar outro item da lista. Agora vale sempre o item que você escolheu.",
+        "en": "Fixed: with some other mods installed, pressing \"Confirm\" in the phone app could do nothing or trigger a different item in the list. Now it always applies to the item you chose.",
+        "es": "Corregido: con algunos otros mods instalados, pulsar \"Confirmar\" en la app del teléfono podía no hacer nada o activar otro elemento de la lista. Ahora siempre vale el elemento que elegiste."
+      }
+    },
+    {
       "id": "guincho",
       "nome": "Tow Truck",
       "versao": "0.9.7",
