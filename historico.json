@@ -1,6 +1,17 @@
 {
   "versoes": [
     {
+      "id": "guincho",
+      "nome": "Tow Truck",
+      "versao": "0.9.6",
+      "data": "2026-12-25",
+      "novidades": {
+        "pt": "Corrigido: apps de outros mods pareciam sumir do celular (agora ficam em \"+ Apps\"), e o nosso app podia travar junto com outros mods.",
+        "en": "Fixed: apps from other mods seemed to disappear from the phone (they are now in \"+ Apps\"), and our app could freeze when used with other mods.",
+        "es": "Corregido: las apps de otros mods parecían desaparecer del teléfono (ahora están en \"+ Apps\"), y nuestra app podía bloquearse junto con otros mods."
+      }
+    },
+    {
       "id": "caminhoneiro",
       "nome": "Trucker Company",
       "versao": "0.9.7",

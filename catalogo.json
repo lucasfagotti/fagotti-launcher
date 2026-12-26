@@ -28,7 +28,7 @@
     {
       "id": "guincho",
       "nome": "Tow Truck",
-      "versao": "0.9.5",
+      "versao": "0.9.6",
       "pagina": "",
       "descricao": {
         "pt": "Trabalhe de guincho: atenda chamados, resgate carros, suba de nível e conquiste o caminhão-guincho.",
@@ -36,12 +36,12 @@
         "es": "Trabaja con la grúa: atiende llamadas, rescata coches, sube de nivel y consigue el camión grúa."
       },
       "novidades": {
-        "pt": "Corrigido: a picape ou a prancha podia capotar ou voar ao pegar um chamado logo depois do outro. Mapa mais claro: seu guincho, o carro para recuperar, o dono e o motorista parado ganharam cada um o seu ícone, no mapa, no minimapa e na bússola.",
-        "en": "Fixed: the pickup or the flatbed could flip or fly off when you took one job right after another. A clearer map: your tow vehicle, the car to recover, its owner and the stranded driver each have their own icon on the map, the minimap and the compass.",
-        "es": "Corregido: la camioneta o la plataforma podía volcar o salir volando al tomar un servicio justo después de otro. Mapa más claro: tu grúa, el auto para recuperar, su dueño y el conductor varado tienen cada uno su propio icono en el mapa, el minimapa y la brújula."
+        "pt": "Os apps de outros mods não parecem mais ter sumido: eles ficam no ícone \"+ Apps\" (antes \"Próxima página\"), e o jogo avisa isso uma vez. Você também pode abrir com F2, com o celular na mão. Corrigido: o app Guincho travava quando outro mod colocava a versão dele do celular por cima da nossa. Também mexemos no caso da picape ou do caminhão vazio que às vezes ficava parado na rua. Se ainda acontecer, conte para a gente.",
+        "en": "Apps from other mods no longer seem to disappear: they are inside the \"+ Apps\" icon (it used to be called \"Próxima página\"), and the game tells you so once. You can also press F2 with the phone in your hand. Fixed: the Tow Truck app froze when another mod put its own version of the phone over ours. We also changed how the mod handles the empty pickup or truck that was sometimes left standing in the road. If you still see it, please tell us.",
+        "es": "Las apps de otros mods ya no parecen haber desaparecido: están en el icono \"+ Apps\" (antes \"Próxima página\"), y el juego lo avisa una vez. También puedes abrirlo con F2, con el teléfono en la mano. Corregido: la app Grúa se bloqueaba cuando otro mod ponía su propia versión del teléfono encima de la nuestra. También cambiamos cómo el mod trata la camioneta o el camión vacío que a veces quedaba parado en la calle. Si todavía te pasa, cuéntanos."
       },
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/guincho-0.9.5/Guincho-0.9.5.zip",
-      "sha256": "afe62cd0b804d3c116b7bf22bb28eb1ba328fa44e9d433c25b795d7180e217bf"
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/guincho-0.9.6/Guincho-0.9.6.zip",
+      "sha256": "2f5683855fdf81bf550b61c2dc1ec557d98562826cc332477a13d2ee7b1e9e27"
     },
     {
       "id": "revenda",
