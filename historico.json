@@ -1,6 +1,17 @@
 {
   "versoes": [
     {
+      "id": "launcher",
+      "nome": "Fagotti Launcher",
+      "versao": "1.8.0",
+      "data": "2026-12-27",
+      "novidades": {
+        "pt": "Meus mods agora mostra também os mods que você ainda não tem, com botão para baixar, mesmo com o jogo aberto.",
+        "en": "My mods now also shows the mods you don't have yet, with a download button, even while the game is open.",
+        "es": "Mis mods ahora también muestra los mods que todavía no tienes, con botón para descargarlos, incluso con el juego abierto."
+      }
+    },
+    {
       "id": "revenda",
       "nome": "Car Flipping",
       "versao": "0.9.8",
