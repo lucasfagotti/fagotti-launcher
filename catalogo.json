@@ -10,14 +10,14 @@
     {
       "id": "caminhoneiro",
       "nome": "Trucker Company",
-      "versao": "0.9.9",
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.9.9/Caminhoneiro-0.9.9.zip",
-      "sha256": "618b106bb18d036ec6164e18a5a837a4e3ba8f434c06b40e4fdc90361818ef7b",
+      "versao": "0.9.10",
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/caminhoneiro-0.9.10/Caminhoneiro-0.9.10.zip",
+      "sha256": "9117d498bf9c36449e088c99d2e9811f7645b1490987641881dbdf6c7083e607",
       "pagina": "",
       "novidades": {
-        "pt": "Corrigido: os apps dos seus outros mods voltaram para a tela do celular. Cada um tem o próprio ícone, e a segunda página funciona de novo, inclusive depois de abrir e fechar um app.",
-        "en": "Fixed: apps from your other mods are back on the phone screen. Each one has its own icon, and the second page works again, also after opening and closing an app.",
-        "es": "Corregido: las apps de tus otros mods vuelven a la pantalla del teléfono. Cada una tiene su propio icono, y la segunda página funciona de nuevo, también después de abrir y cerrar una app."
+        "pt": "Traz o Fagotti Launcher 1.8.0: a aba Meus mods agora mostra também os mods que você ainda não tem, com botão para baixar. Nada mudou dentro do jogo.",
+        "en": "Includes Fagotti Launcher 1.8.0: the My mods tab now also shows the mods you don't have yet, with a download button. Nothing changed inside the game.",
+        "es": "Incluye Fagotti Launcher 1.8.0: la pestaña Mis mods ahora también muestra los mods que todavía no tienes, con botón para descargarlos. Nada cambió dentro del juego."
       },
       "descricao": {
         "pt": "Monte sua transportadora: crie a companhia, alugue ou compre sedes, contrate motoristas e entregue cargas por todo o mapa.",
