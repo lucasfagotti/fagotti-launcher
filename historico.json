@@ -3,6 +3,17 @@
     {
       "id": "launcher",
       "nome": "Fagotti Launcher",
+      "versao": "1.8.1",
+      "data": "2026-12-27",
+      "novidades": {
+        "pt": "O Corrigir agora percebe quando o celular dos mods está em uma versão antiga, que podia esconder os apps de outros mods.",
+        "en": "Fix now notices when the mods' phone is an old version, which could hide apps from other mods.",
+        "es": "Corregir ahora detecta cuando el teléfono de los mods es de una versión antigua, que podía ocultar las apps de otros mods."
+      }
+    },
+    {
+      "id": "launcher",
+      "nome": "Fagotti Launcher",
       "versao": "1.8.0",
       "data": "2026-12-27",
       "novidades": {
