@@ -28,7 +28,7 @@
     {
       "id": "guincho",
       "nome": "Tow Truck",
-      "versao": "0.9.8",
+      "versao": "0.9.9",
       "pagina": "",
       "descricao": {
         "pt": "Trabalhe de guincho: atenda chamados, resgate carros, suba de nível e conquiste o caminhão-guincho.",
@@ -36,12 +36,12 @@
         "es": "Trabaja con la grúa: atiende llamadas, rescata coches, sube de nivel y consigue el camión grúa."
       },
       "novidades": {
-        "pt": "Corrigido: os apps dos seus outros mods voltaram para a tela do celular. Cada um tem o próprio ícone, e a segunda página funciona de novo, inclusive depois de abrir e fechar um app.",
-        "en": "Fixed: apps from your other mods are back on the phone screen. Each one has its own icon, and the second page works again, also after opening and closing an app.",
-        "es": "Corregido: las apps de tus otros mods vuelven a la pantalla del teléfono. Cada una tiene su propio icono, y la segunda página funciona de nuevo, también después de abrir y cerrar una app."
+        "pt": "Traz o Fagotti Launcher 1.8.0: a aba Meus mods agora mostra também os mods que você ainda não tem, com botão para baixar. Nada mudou dentro do jogo.",
+        "en": "Includes Fagotti Launcher 1.8.0: the My mods tab now also shows the mods you don't have yet, with a download button. Nothing changed inside the game.",
+        "es": "Incluye Fagotti Launcher 1.8.0: la pestaña Mis mods ahora también muestra los mods que todavía no tienes, con botón para descargarlos. Nada cambió dentro del juego."
       },
-      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/guincho-0.9.8/Guincho-0.9.8.zip",
-      "sha256": "f58bce65c293680f0fb67f911e1469c6b6619eb3678f54f79e91e7259ce1412b"
+      "url": "https://github.com/lucasfagotti/fagotti-launcher/releases/download/guincho-0.9.9/Guincho-0.9.9.zip",
+      "sha256": "15ec52bdcabac244836dfc9b8e84f0b101bc0c90c37cb4655c8d6eb352847ce2"
     },
     {
       "id": "revenda",
